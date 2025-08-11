@@ -10,3 +10,6 @@
 
 ## 📅 회의록
 * 📅 [회의록](https://www.notion.so/24c0552344118001aadec16b7391cd40?source=copy_link)
+
+## 🏢 그룹 기록
+* 🚸 [멘토링 일지](https://www.notion.so/24c05523441180d98d11f4af6a5c9b85?source=copy_link)
