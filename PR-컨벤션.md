@@ -38,3 +38,6 @@
 
 **5. 최종 점검 후 Create pull request 진행**
 
+## 변경 사항
+
+- 자동적으로 PR 컨벤션이 적용될 수 있도록 Template 추가 완료
