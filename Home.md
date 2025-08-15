@@ -3,11 +3,82 @@
 </div>
 
 ## 💬 개요
+
 ## 🧸 팀원 소개
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="150">
+        <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 10px; background: white;">
+          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Bear.png" width="80" height="80" alt="🐻"/>
+          <div style="font-weight: bold; margin-bottom: 8px;"><a href="https://github.com/junye0l">김준열</a></div>
+          <img src="https://img.shields.io/badge/ISTJ-4A90E2?style=flat-square&logoColor=white" alt="ISTJ"/>
+          <br><div style="margin-top: 5px;"><code>FE</code></div>
+        </div>
+      </td>
+      <td align="center" width="150">
+        <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 10px; background: white;">
+          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Fox.png" width="80" height="80" alt="🦊"/>
+          <div style="font-weight: bold; margin-bottom: 8px;"><a href="https://github.com/FE-kimwonseon">김원선</a></div>
+          <img src="https://img.shields.io/badge/ENFJ-50C878?style=flat-square&logoColor=white" alt="ENFJ"/>
+          <br><div style="margin-top: 5px;"><code>FE</code></div>
+        </div>
+      </td>
+      <td align="center" width="150">
+        <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 10px; background: white;">
+          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Cat%20Face.png" width="80" height="80" alt="🐱"/>
+          <div style="font-weight: bold; margin-bottom: 8px;"><a href="https://github.com/jeschun">박신천</a></div>
+          <img src="https://img.shields.io/badge/INFP-FF8C42?style=flat-square&logoColor=white" alt="INFP"/>
+          <br><div style="margin-top: 5px;"><code>FE</code></div>
+        </div>
+      </td>
+      <td align="center" width="150">
+        <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 10px; background: white;">
+          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Dog%20Face.png" width="80" height="80" alt="🐶"/>
+          <div style="font-weight: bold; margin-bottom: 8px;"><a href="https://github.com/YOOJEYEONG">유제영</a></div>
+          <img src="https://img.shields.io/badge/INTP-9B59B6?style=flat-square&logoColor=white" alt="INTP"/>
+          <br><div style="margin-top: 5px;"><code>FE</code></div>
+        </div>
+      </td>
+      <td align="center" width="150">
+        <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 10px; background: white;">
+          <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Panda.png" width="80" height="80" alt="🐼"/>
+          <div style="font-weight: bold; margin-bottom: 8px;"><a href="https://github.com/ChanMinJeong">정찬민</a></div>
+          <img src="https://img.shields.io/badge/ESTP-E74C3C?style=flat-square&logoColor=white" alt="ESTP"/>
+          <br><div style="margin-top: 5px;"><code>FE</code></div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+
 ## 🗂️ 기술 스택
+
+<div align="center">
+
+### **Common** <br>
+![JavaScript](https://img.shields.io/badge/🟨_JavaScript-F7DF1E?style=for-the-badge&logoColor=black)
+![Swagger](https://img.shields.io/badge/📋_Swagger-85EA2D?style=for-the-badge&logoColor=black)
+
+### **Frontend** <br>
+![React](https://img.shields.io/badge/⚛️_React-61DAFB?style=for-the-badge&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/🎨_TailwindCSS-38B2AC?style=for-the-badge&logoColor=white)
+![Vite](https://img.shields.io/badge/⚡_Vite-646CFF?style=for-the-badge&logoColor=white)
+
+### **DevOps** <br>
+![Git](https://img.shields.io/badge/🐙_Git-F05032?style=for-the-badge&logoColor=white)
+![GitHub](https://img.shields.io/badge/🐱_GitHub-181717?style=for-the-badge&logoColor=white)
+![Figma](https://img.shields.io/badge/🎭_Figma-F24E1E?style=for-the-badge&logoColor=white)
+![Notion](https://img.shields.io/badge/📝_Notion-000000?style=for-the-badge&logoColor=white)
+![Discord](https://img.shields.io/badge/💬_Discord-7289DA?style=for-the-badge&logoColor=white)
+
+</div>
+
 ## 🌟 프로젝트 소개
+
 ## 🧑🏻 플로우 차트
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/07b9d216-352f-4bfa-970b-d6be16e0e773" alt="User Flow Chart" style="width: 100%; max-width: 100%; height: auto; display: block; margin: 0;">
 </div>
-
