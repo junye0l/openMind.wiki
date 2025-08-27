@@ -2,6 +2,12 @@
   <img src="https://github.com/user-attachments/assets/bf80cc4c-5a36-48ca-86b8-6d410847ba47" alt="프로젝트 타이틀" style="width: 100%; max-width: 100%; height: auto; display: block; margin: 0;">
 </div>
 
+## 📅 프로젝트 기간
+
+### `2025.08.09 ~ 2025.08.26`
+
+[최종 배포](https://openm.netlify.app/)
+
 ## 💬 개요
 `오픈마인드`는 사용자들이 서로에게 익명으로 질문하고 답변할 수 있는 소셜 Q&A 플랫폼입니다.<br>
 사용자는 자신만의 질문 페이지를 생성하여 다른 사람들로부터 익명의 질문을 받고, 이에 대해 공개적으로 답변할 수 있습니다. 
@@ -55,25 +61,88 @@
   </table>
 </div>
 
+## 📋 역할 분배
+
+<div align="center">
+  <table>
+    <tr>
+      <th>🐻 김준열</th>
+      <th>🦊 김원선</th>
+      <th>🐱 박신천</th>
+      <th>🐶 유제영</th>
+      <th>🐼 정찬민</th>
+    </tr>
+    <tr>
+      <td align="center">
+        • 메인 페이지 개발<br>
+        • 404 페이지 개발<br>
+        • 피드 생성 기능<br>
+        • 반응형 구현<br>
+        • 프로젝트 초기 설정<br>
+        • Netlify 자동 배포 설정<br>
+        • 발표자료 준비 및 배포, 발표
+      </td>
+      <td align="center">
+        • 개별 페이지 개발<br>
+        • 무한스크롤 기능 개발<br>
+        • SNS 공유 기능 개발<br>
+        • Skeleton UI 기능 개발<br>
+        • 반응형 구현<br>
+        • 프로젝트 초기 설정
+      </td>
+      <td align="center">
+        • 질문 작성 모달 페이지 개발<br>
+        • 질문 작성 기능 개발<br>  
+        • 반응형 구현
+      </td>
+      <td align="center">
+        • 전체 피드 리스트 페이지 개발<br>
+        • 페이지네이션 기능 개발<br>
+        • 전체 피드 리스트 옵션 기능 개발<br>
+        • 반응형 구현<br>
+        • 프로젝트 초기 설정
+      </td>
+      <td align="center">
+        • 본인 페이지 개발<br>
+        • 답변 작성, 수정, 삭제 기능 개발<br>
+        • 타인 질문 삭제 기능 개발<br>
+        • 무한스크롤 기능 개발<br>
+        • 반응형 구현
+      </td>
+    </tr>
+  </table>
+</div>
+
 ## 🗂️ 기술 스택
 
 <div align="center">
 
-### **Common** <br>
-![JavaScript](https://img.shields.io/badge/🟨_JavaScript-F7DF1E?style=for-the-badge&logoColor=black)
-![Swagger](https://img.shields.io/badge/📋_Swagger-85EA2D?style=for-the-badge&logoColor=black)
-
-### **Frontend** <br>
-![React](https://img.shields.io/badge/⚛️_React-61DAFB?style=for-the-badge&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/🎨_TailwindCSS-38B2AC?style=for-the-badge&logoColor=white)
-![Vite](https://img.shields.io/badge/⚡_Vite-646CFF?style=for-the-badge&logoColor=white)
-
-### **DevOps** <br>
+### **환경설정** <br>
 ![Git](https://img.shields.io/badge/🐙_Git-F05032?style=for-the-badge&logoColor=white)
 ![GitHub](https://img.shields.io/badge/🐱_GitHub-181717?style=for-the-badge&logoColor=white)
-![Figma](https://img.shields.io/badge/🎭_Figma-F24E1E?style=for-the-badge&logoColor=white)
+![React](https://img.shields.io/badge/⚛️_React-61DAFB?style=for-the-badge&logoColor=white)
+![Vite](https://img.shields.io/badge/⚡_Vite-646CFF?style=for-the-badge&logoColor=white)
+![Node.js](https://img.shields.io/badge/📗_Node.js-339933?style=for-the-badge&logoColor=white)
+![npm](https://img.shields.io/badge/📦_npm-CB3837?style=for-the-badge&logoColor=white)
+![Netlify](https://img.shields.io/badge/🌐_Netlify-00C7B7?style=for-the-badge&logoColor=white)
+
+### **개발** <br>
+![React](https://img.shields.io/badge/⚛️_React-61DAFB?style=for-the-badge&logoColor=white)
+![JavaScript](https://img.shields.io/badge/🟨_JavaScript-F7DF1E?style=for-the-badge&logoColor=black)
+![HTML5](https://img.shields.io/badge/🔶_HTML5-E34F26?style=for-the-badge&logoColor=white)
+![CSS3](https://img.shields.io/badge/🔷_CSS3-1572B6?style=for-the-badge&logoColor=white)
+
+### **라이브러리** <br>
+![TailwindCSS](https://img.shields.io/badge/🎨_TailwindCSS-38B2AC?style=for-the-badge&logoColor=white)
+![React Router](https://img.shields.io/badge/🛣️_React_Router-CA4245?style=for-the-badge&logoColor=white)
+![Axios](https://img.shields.io/badge/📡_Axios-5A29E4?style=for-the-badge&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/🎭_Framer_Motion-0055FF?style=for-the-badge&logoColor=white)
+![SVGR](https://img.shields.io/badge/🖼️_SVGR-FF61F6?style=for-the-badge&logoColor=white)
+
+### **협업** <br>
 ![Notion](https://img.shields.io/badge/📝_Notion-000000?style=for-the-badge&logoColor=white)
 ![Discord](https://img.shields.io/badge/💬_Discord-7289DA?style=for-the-badge&logoColor=white)
+![Figma](https://img.shields.io/badge/🎭_Figma-F24E1E?style=for-the-badge&logoColor=white)
 
 </div>
 
